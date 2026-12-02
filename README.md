@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of South Carolina
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of South Carolina, United States, which global-law reads at `united-states/south-carolina-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of South Carolina, United States, which global-law reads at `united-states/south-carolina/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of South Carolina in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 10,635 decisions from 1796-01-01 to the end of the source (S.C., S.C.L., S.C. Eq., S.E.2d).
